@@ -517,6 +517,7 @@ Nhóm có thể sử dụng công cụ AI để:
 - Giải thích kiến thức về hệ điều hành và thuật toán.
 - Tham khảo cấu trúc chương trình và giải pháp thiết kế.
 - Gợi ý kiểm thử và phát hiện lỗi.
+- Nhờ AI hỗ trợ dựng giao diện
 - Hỗ trợ rà soát code và tài liệu.
 - Hỗ trợ viết tài liệu báo cáo bằng tài liệu đã soạn sẵn. ( checkpoint1,checkpoint2 )
 - Công cụ AI đã dùng: ClaudeAI, Google Gemini
